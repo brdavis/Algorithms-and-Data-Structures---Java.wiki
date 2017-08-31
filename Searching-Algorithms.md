@@ -1,5 +1,4 @@
 # Searching Algorithms
-### Sequential Search
 ### Linear Search
   
 **Brief Description:**  

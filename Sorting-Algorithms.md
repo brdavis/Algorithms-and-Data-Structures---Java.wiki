@@ -24,72 +24,7 @@ selection_sort_algorithm(an array of integers){
 }
 
 ```
-**Example problem**  
-Sorry the array : 2 1 3 4
 
-```
-current array: 2 1 3 4
-selection_sort_algorithm(2 1 3 4){ 
-    for ( i = 0 to 3) {
-        minimum index = 0
-            // iterate through array to find smallest number in the array
-            for (j = 1 to 3){ 
-                if (1 < 2? -> yes) {
-                    minimum index = 1
-                 }
-             
-            // now that you have the smallest value place it in the left most space of the array
-            // this is essentially 'swap'
-            temporary variable = array[minimum index]
-            array[minimum index] = array[i]  
-            array[i] = temporary variable
-        }
-    }
-}
-
-current array: 2 1 3 4
-selection_sort_algorithm(2 1 3 4){ 
-    for ( i = 0 to 3) {
-        minimum index = 1
-            // iterate through array to find smallest number in the array
-            for (j = 2 to 3){ 
-                if (3 < 1? -> no) {
-                    minimum index = 1
-                 }
-             
-            // now that you have the smallest value place it in the left most space of the array
-            // this is essentially 'swap'
-            temporary variable = array[minimum index]
-            array[minimum index] = array[i]  
-            array[i] = temporary variable
-        }
-    }
-}
-
-current array: 2 1 3 4
-selection_sort_algorithm(2 1 3 4){ 
-    for ( i = 0 to 3) {
-        minimum index = 1
-            // iterate through array to find smallest number in the array
-            for (j = 2 to 3){ 
-                if (4 < 1? -> no) {
-                    minimum index = 1
-                 }
-             
-            (now we fall out of the loop)
-            // now that you have the smallest value place it in the left most space of the array
-            // this is essentially 'swap'
-            temporary variable = 1
-            array[1] = 2
-            array[0] = 1
-        }
-    }
-}
-current array: 1 2 3 4
-
-This algorithm would then repeat until the outer loop is finished.
-
-```
  
 ### Bubble Sort
 **Description**  
@@ -113,44 +48,6 @@ bubble_sort_algorithm(array of integers){
        print array     
 }
 ```
-**Example Problem**  
-Sorry the array : 2 1 3 4  
-```
-current array- 2 1 3 4
-bubble_sort_algorithm(2 1 3 4){ 
-    while(true) {
-        for (i = 0 to 3) {
-            swapped = false		
-            for (j = 0 to number of elements){
-                //compare the adjacent elements  
-                if (2 > 1? -> no){
-                //swap them 
-                swap(2, 1)		 
-                swapped = true
-             }
-        }  
-      //if no number was swapped then loop stops and array is in order
-       print array     
-}
-
-current array- 1 2 3 4
-bubble_sort_algorithm(2 1 3 4){ 
-    while(true) {
-        for (i = 0 to 3) {
-            swapped = false		
-            for (j = 0 to number of elements){
-                //compare the adjacent elements  
-                if (2 > 1? -> no){
-                //swap them 
-                swap(2, 1)		 
-                swapped = true
-             }
-        }  
-      //if no number was swapped then loop stops and array is in order
-       print array     
-}
-```
-
 ### Insertion Sort
 ### Merge Sort
 

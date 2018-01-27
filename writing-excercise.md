@@ -74,10 +74,8 @@ Call myadd_mex. Provide a value for u (make it 3). Don’t provide a value for v
 ```
 mcadd_mex(3) 
 ```  
-ans =    
-
-    45  
-
+ans =     
+45
 
 
 

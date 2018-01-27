@@ -66,15 +66,18 @@ cfg.ConstantInputs = 'Remove';
 
 
 Generate the  MEX function for myadd_mex so that u has the type of the number 2 and v has constant value 42.
-```codegen  -config cfg -args {2, coder.Constant(42)}  myadd ```  
+```
+codegen  -config cfg -args {2, coder.Constant(42)}  myadd 
+```  
 
 Call myadd_mex. Provide a value for u (make it 3). Don’t provide a value for v.
 ```
-mcadd_mex(3)   
+mcadd_mex(3) 
+```  
 ans =    
 
     45  
-```
+
 
 
 

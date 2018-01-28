@@ -1,3 +1,4 @@
+
 ## Constant Inputs 
 
 If you know that your primary inputs will not change at run time, overhead can be reduced in the generated code by specifying that the primary inputs are constant values.
@@ -36,7 +37,7 @@ myadd_mex(4, 42)
 ans =  
       46  
 
-**Constant Inputs options **  
+**Constant Inputs options**  
 
 If you use the same test file to run the original MATLAB® function and the MEX function, then the MEX function signature must contain the constant inputs. Otherwise, you can control whether the signature of a generated MEX function will include constant inputs. 
 

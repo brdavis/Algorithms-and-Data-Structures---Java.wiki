@@ -1,7 +1,7 @@
 
 ## Constant Inputs 
 
-Constant inputs are function inputs that never change. If you know that your primary inputs will not change at run-time, overhead can be reduced in the generated code by specifying that the primary inputs are constant values.
+If you know that your primary inputs will not change at run-time, overhead can be reduced in the generated code by specifying that the primary inputs are constant values.
 
 Constant inputs are commonly used for values that specify the sizes or types of data, and flags that control how an algorithm executes.
 
@@ -53,6 +53,7 @@ The configuration object property **ConstantInputs** controls whether you will h
 1. If you set **ConstantInputs** to the default 'CheckValues', a value must be provided for the constant input when you call the MEX function and that value must match the specified constant input value.
 
 ```
+cfg.ConstantInputs = 'CheckValues';
 myadd_mex(4, 42) 
 ```
 ans =  
@@ -60,6 +61,7 @@ ans =
 
 2. If you set **ConstantInputs** to 'IgnoreValues', a value must be provided for the constant input when you call the MEX function but that value does not have to match the specified constant input value. 
 ``` 
+cfg.ConstantInputs = 'IgnoreValues';
 mcadd_mex(4, 142) 
 ```  
 ans =  
@@ -67,6 +69,7 @@ ans =
 
 3. If you set **ConstantInputs** to 'Remove', the a value does not have to be provided for constant input when you call the MEX function.
 ```
+cfg.ConstantInputs = 'Remove';
 myadd_mex(4) 
 ```  
 ans =  
